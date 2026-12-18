@@ -238,9 +238,8 @@ function App() {
       </section>
 
       <footer className="footer">
-        <span>made for someone special</span>
+        <span>Menu dành riêng cho bé iu</span>
         <Heart size={14} fill="currentColor" />
-        <span>menu no. 01</span>
       </footer>
     </main>
   );
