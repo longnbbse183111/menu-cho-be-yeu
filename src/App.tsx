@@ -50,7 +50,7 @@ const drinkGroups: DrinkGroup[] = [
   {
     place: 'Starbucks',
     accent: 'green',
-    drinks: ['Matcha đá xay', 'Trà ổi'],
+    drinks: ['Matcha đá xay', 'Trà bưởi'],
   },
   {
     place: 'MORE Matcha',
@@ -69,7 +69,7 @@ const wheelItems = [
   'Trà nhãn sen',
   'Phindi hạnh nhân',
   'Matcha đá xay',
-  'Trà ổi',
+  'Trà bưởi',
   'Ô long nhài sữa',
   'Hồng trà mật ong',
   'mk4 caramel (Oat) 50 đường',
