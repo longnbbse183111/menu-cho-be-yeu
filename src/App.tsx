@@ -150,8 +150,7 @@ function App() {
           <section className="menu-list-page" aria-label="Danh sách quán và món">
             <div className="menu-list-heading">
               <div>
-                <p className="menu-kicker">the little drink menu</p>
-                <h2>Chọn vị yêu thích</h2>
+                <p className="menu-kicker">The little drink menu</p>
               </div>
             </div>
             <div className="drink-list-grid">
