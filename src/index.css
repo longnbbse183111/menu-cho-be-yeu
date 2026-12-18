@@ -605,9 +605,9 @@ button:disabled {
 }
 
 .wheel-label {
-  fill: #704951;
+  fill: #713846;
   font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: .01em;
   paint-order: stroke;
@@ -640,6 +640,10 @@ button:disabled {
   background: #a84f69;
   box-shadow: 0 3px 9px rgba(122, 70, 86, .2);
   transform: translate(-50%, -50%);
+}
+
+.wheel-center svg {
+  transition: transform 4.2s cubic-bezier(.14, .74, .17, 1);
 }
 
 .spin-button {
@@ -739,6 +743,5 @@ button:disabled {
   .lucky-intro > p:not(.section-kicker) { margin-top: 21px; }
   .wheel-area { margin-top: 44px; }
   .wheel { width: min(330px, 82vw); }
-  .wheel-label { font-size: 10px; }
   .footer { padding-bottom: 25px; font-size: 8px; }
 }

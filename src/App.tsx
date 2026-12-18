@@ -226,7 +226,13 @@ function App() {
               })}
               <circle className="wheel-rim" cx="200" cy="200" r="189" />
             </svg>
-            <div className="wheel-center"><Heart size={20} fill="currentColor" /></div>
+            <div className="wheel-center">
+              <Heart
+                size={20}
+                fill="currentColor"
+                style={{ transform: `rotate(${-rotation}deg)` }}
+              />
+            </div>
           </div>
           <button className="spin-button" type="button" onClick={spinWheel} disabled={isSpinning}>
             {isSpinning ? 'Đang chọn...' : 'Quay thôi'}
