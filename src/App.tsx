@@ -56,7 +56,7 @@ const drinkGroups: DrinkGroup[] = [
     place: 'MORE Matcha',
     accent: 'rose',
     drinks: [
-      'mk4 caramel (Oat) 50 đường',
+      'mk4 caramel (Oat) 25 đường',
       'mk4 caramel (London) 50 đường',
       'mk4 kem mè sữa (Oat) 50 đường',
     ],
